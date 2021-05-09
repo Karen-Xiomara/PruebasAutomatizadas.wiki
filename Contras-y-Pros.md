@@ -12,7 +12,7 @@
 2)No recomendable para componentes con identificadores dinámicos
 3)Curva de aprendizaje
 
-##KRAKEN
+## KRAKEN
 
 ## Pros:
 
