@@ -1,7 +1,9 @@
 # CYPRESS
 
 **Pros:**
-
+1. qq
+2. ddd
+3. ddd  
 1)Amplia documentación de la herramienta
 2)Permite la grabación de los escenarios de pruebas.
 3)Más rápida
